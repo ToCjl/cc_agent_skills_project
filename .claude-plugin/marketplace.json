@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "skills-project",
+  "description": "本地 Claude Code / Codex 技能插件集。",
+  "owner": {
+    "name": "cjl"
+  },
+  "plugins": [
+    {
+      "name": "cc",
+      "source": "./",
+      "description": "生成并维护带提交戳、证据引用和漂移检查的仓库 Agent 导览。",
+      "category": "productivity"
+    }
+  ]
+}

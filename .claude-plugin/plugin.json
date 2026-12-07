@@ -1,0 +1,14 @@
+{
+  "name": "cc",
+  "description": "生成并维护带提交戳、证据引用和漂移检查的仓库 Agent 导览。",
+  "author": {
+    "name": "cjl"
+  },
+  "license": "MIT",
+  "keywords": [
+    "orientation",
+    "agents",
+    "documentation",
+    "repo"
+  ]
+}

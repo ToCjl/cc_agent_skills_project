@@ -1,0 +1,6 @@
+interface:
+  display_name: "Orient"
+  short_description: "生成并维护带证据引用、提交戳和漂移检查的仓库 Agent 导览"
+  default_prompt: "Use $orient init to generate an evidence-backed repository orientation guide."
+policy:
+  allow_implicit_invocation: false
