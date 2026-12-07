@@ -17,18 +17,18 @@ Claude Code / Codex 技能插件集。
 交互式：
 
 ```
-/plugin marketplace add /home/cjl/skills_project
+/plugin marketplace add ToCjl/cc_agent_skills_project
 /plugin install cc@skills-project
 ```
 
 或命令行：
 
 ```bash
-claude plugin marketplace add /home/cjl/skills_project
+claude plugin marketplace add ToCjl/cc_agent_skills_project
 claude plugin install cc@skills-project
 ```
 
-发布到 GitHub 后，源可换成 `owner/repo`。临时调试也可以直接：
+本地开发时可以直接加载当前目录，改动立即生效：
 
 ```bash
 claude --plugin-dir /home/cjl/skills_project
@@ -37,11 +37,11 @@ claude --plugin-dir /home/cjl/skills_project
 ### Codex
 
 ```bash
-codex plugin marketplace add /home/cjl/skills_project
+codex plugin marketplace add https://github.com/ToCjl/cc_agent_skills_project.git
 codex plugin add cc@skills-project
 ```
 
-推送到 Git 仓库后，`plugin marketplace add` 同样接受仓库 URL。
+本地开发时也可以把上面第一行换成 `codex plugin marketplace add /home/cjl/skills_project`。
 
 ## 使用
 
