@@ -1,4 +1,4 @@
-# skills-project
+# agent_skills
 
 Claude Code / Codex 技能插件集。
 
@@ -18,14 +18,14 @@ Claude Code / Codex 技能插件集。
 
 ```
 /plugin marketplace add ToCjl/cc_agent_skills_project
-/plugin install cc@skills-project
+/plugin install cc@agent_skills
 ```
 
 或命令行：
 
 ```bash
 claude plugin marketplace add ToCjl/cc_agent_skills_project
-claude plugin install cc@skills-project
+claude plugin install cc@agent_skills
 ```
 
 本地开发时可以直接加载当前目录，改动立即生效：
@@ -38,7 +38,7 @@ claude --plugin-dir /home/cjl/skills_project
 
 ```bash
 codex plugin marketplace add https://github.com/ToCjl/cc_agent_skills_project.git
-codex plugin add cc@skills-project
+codex plugin add cc@agent_skills
 ```
 
 本地开发时也可以把上面第一行换成 `codex plugin marketplace add /home/cjl/skills_project`。

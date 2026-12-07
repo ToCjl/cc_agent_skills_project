@@ -1,6 +1,6 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "skills-project",
+  "name": "agent_skills",
   "description": "本地 Claude Code / Codex 技能插件集。",
   "owner": {
     "name": "cjl"
